@@ -1,1 +1,5 @@
-GDD
+-Core Concept & Vision
+-Story and Narrative
+-Gameplay Mechanics
+-Level Design
+-User Interface
