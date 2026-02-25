@@ -1,0 +1,50 @@
+<div style="max-width: 720px; margin: auto; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+
+  <h1 style="text-align: center; margin-bottom: 0.25em;">🎮 Bound By Death</h1>
+  <p style="text-align: center; font-size: 1.1em; color: #666;">
+    A game by <strong>Ravenwhisp Studios</strong>
+  </p>
+
+  <hr style="margin: 1.5em 0;">
+
+  <table style="width: 100%; border-collapse: collapse;">
+    <tr>
+      <td style="padding: 0.5em 0; font-weight: bold; width: 30%;">Studio</td>
+      <td>Ravenwhisp Studios</td>
+    </tr>
+    <tr>
+      <td style="padding: 0.5em 0; font-weight: bold;">Website</td>
+      <td>
+        <a href="https://ravenwhispstudios.github.io/" target="_blank">
+          ravenwhispstudios.github.io
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <hr style="margin: 1.5em 0;">
+
+  <h2>🌐 Social Media</h2>
+
+  <ul style="line-height: 1.8;">
+    <li>
+      🐦 <strong>Twitter / X:</strong>
+      <a href="https://x.com/Raven_Whisp" target="_blank">@Raven_Whisp</a>
+    </li>
+    <li>
+      📸 <strong>Instagram:</strong>
+      <em>Coming soon</em>
+    </li>
+    <li>
+      💼 <strong>LinkedIn:</strong>
+      <em>Coming soon</em>
+    </li>
+    <li>
+      ▶️ <strong>YouTube:</strong>
+      <em>Coming soon</em>
+    </li>
+  </ul>
+
+  <hr style="margin: 1.5em 0;">
+
+</div>
