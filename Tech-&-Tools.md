@@ -6,11 +6,9 @@
 
     <!-- Visual Studio -->
     <div style="border: 1px solid #ddd; border-radius: 10px; padding: 1em;">
-<img width="10" height="10" alt="Visual-Studio-Logo-2019" src="https://github.com/user-attachments/assets/2e743d14-5aaa-416f-8259-3da976b9f16e" />
+        <img width="20" height="20" alt="Visual-Studio-Logo-2019" src="https://github.com/user-attachments/assets/2e743d14-5aaa-416f-8259-3da976b9f16e" />
 
-  <p style="margin: 0;">
-    Primary IDE for developing the game and custom engine using C++.
-  </p>
+     <p style="margin: 0;"> Primary IDE for developing the game and custom engine using C++.</p>
 </div>
 
     <!-- Engine -->
