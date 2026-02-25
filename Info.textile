@@ -33,15 +33,7 @@
     </li>
     <li>
       📸 <strong>Instagram:</strong>
-      <em>Coming soon</em>
-    </li>
-    <li>
-      💼 <strong>LinkedIn:</strong>
-      <em>Coming soon</em>
-    </li>
-    <li>
-      ▶️ <strong>YouTube:</strong>
-      <em>Coming soon</em>
+      <a href="https://www.instagram.com/ravenwhisp_studios</a>
     </li>
   </ul>
 
