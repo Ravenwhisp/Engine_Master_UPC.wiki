@@ -6,7 +6,11 @@
 
     <!-- Visual Studio -->
     <div style="border: 1px solid #ddd; border-radius: 10px; padding: 1em;">
-      <img width="10" height="10" alt="Visual-Studio-Logo-2019" src="https://github.com/user-attachments/assets/aa29dec1-dbec-4ef3-b6a4-af03122c4d16" />
+<img
+  src="https://github.com/user-attachments/assets/aa29dec1-dbec-4ef3-b6a4-af03122c4d16"
+  alt="Visual Studio Logo"
+  style="width: 40px; height: 40px; object-fit: contain; display: block;"
+/>
       <p>Primary IDE for developing the game and custom engine using C++.</p>
     </div>
 
