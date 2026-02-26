@@ -1,3 +1,5 @@
+# 🪶 Ravenwhisp Wiki
+
 Welcome to the official **Bound By Death** development wiki — the central hub for all documentation related to the game's design, vision, and production, created by **Ravenwhisp Studios**.
 
 ---
