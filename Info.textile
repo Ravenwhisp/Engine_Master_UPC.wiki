@@ -1,42 +1,27 @@
-<div style="max-width: 720px; margin: auto; font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;">
+# 🎮 Bound By Death
 
-  <h1 style="text-align: center; margin-bottom: 0.25em;">🎮 Bound By Death</h1>
-  <p style="text-align: center; font-size: 1.1em; color: #666;">
-    A game by <strong>Ravenwhisp Studios</strong>
-  </p>
+> A game by **Ravenwhisp Studios**
 
-  <hr style="margin: 1.5em 0;">
+---
 
-  <table style="width: 100%; border-collapse: collapse;">
-    <tr>
-      <td style="padding: 0.5em 0; font-weight: bold; width: 30%;">Studio</td>
-      <td>Ravenwhisp Studios</td>
-    </tr>
-    <tr>
-      <td style="padding: 0.5em 0; font-weight: bold;">Website</td>
-      <td>
-        <a href="https://ravenwhispstudios.github.io/" target="_blank">
-          ravenwhispstudios.github.io
-        </a>
-      </td>
-    </tr>
-  </table>
+## 📋 Project Info
 
-  <hr style="margin: 1.5em 0;">
+| | |
+|---|---|
+| **Title** | Bound By Death |
+| **Studio** | Ravenwhisp Studios |
+| **Website** | [ravenwhispstudios.github.io](https://ravenwhispstudios.github.io/) |
 
-  <h2>🌐 Social Media</h2>
+---
 
-  <ul style="line-height: 1.8;">
-    <li>
-      🐦 <strong>Twitter / X:</strong>
-      <a href="https://x.com/Raven_Whisp" target="_blank">@Raven_Whisp</a>
-    </li>
-    <li>
-      📸 <strong>Instagram:</strong>
-      <a href="https://www.instagram.com/ravenwhisp_studios">ravenwhisp_studios</a>
-    </li>
-  </ul>
+## 🌐 Social Media
 
-  <hr style="margin: 1.5em 0;">
+| Platform | Handle |
+|----------|--------|
+| 🐦 **Twitter / X** | [@Raven_Whisp](https://x.com/Raven_Whisp) |
+| 📸 **Instagram** | [@ravenwhisp_studios](https://www.instagram.com/ravenwhisp_studios) |
+| 🎥 **YouTube** | [@Ravenwhisp](https://www.youtube.com/@Ravenwhisp) |
+| 💼 **LinkedIn** | [Ravenwhisp](https://www.linkedin.com/company/ravenwhisp) |
+| 🎵 **TikTok** | [@ravenwhisp.studio](https://www.tiktok.com/@ravenwhisp.studio) |
 
-</div>
+---
