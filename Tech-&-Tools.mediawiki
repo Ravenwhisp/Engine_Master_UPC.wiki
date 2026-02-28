@@ -1,1 +1,83 @@
-XD
+# 🛠️ Tech & Tools
+
+---
+
+## 💻 Development
+
+### Visual Studio 2022
+For developing the game and the game engine in the C++ language.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechVisualStudio.png" width="300"/>
+</p>
+
+### ⚙️ *ourEngineName*
+For developing game features and level editing.
+
+---
+
+## 🤝 Communication & Organization
+
+### Discord
+For meetings and discussions.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechDiscord.png" width="300"/>
+</p>
+
+### GitHub
+For project storage, registering progress and discussion for specific features.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechGithub.png" width="300"/>
+</p>
+
+### Notion
+For organization and planning, and writing documentation.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechNotion.png" width="300"/>
+</p>
+
+---
+
+## 🎨 Art & Design
+
+### Adobe Substance Painter
+Retexturing.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechAdobe.png" width="300"/>
+</p>
+
+### ZBrush
+For possible modelling and sculpting.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/Techzbrush.png" width="300"/>
+</p>
+
+### Maya
+For retopology and general 3D work.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechMaya.jpg" width="300"/>
+</p>
+
+### Clip Studio Paint & Procreate
+Illustration and animation.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechClipStudio.png" width="300"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/TechProcreate.png" width="300"/>
+</p>
+
+---
+
+## 📊 Performance
+
+### PIX
+For testing GPU performance and identifying problems.
