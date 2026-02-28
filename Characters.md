@@ -13,15 +13,15 @@
 - **Emotional Tone:** A timeless entity trapped in a mortal bond. His presence is calm yet imposing, embodying inevitability and melancholy.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/DeathOriginal.PNG" width="400"/>
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/Death1.PNG" width="700"/>
 </p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/Death2.PNG" width="900"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/DeathOriginal.PNG" width="400"/>
 </p>
 
 ### 🎮 Abilities
@@ -54,6 +54,10 @@
   <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/Lyriell3.PNG" width="700"/>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/LyriellOriginal.PNG" width="400"/>
+</p>
+
 ### 🎮 Abilities
 
 <p align="center">
@@ -78,6 +82,10 @@
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/Aelorin2.PNG" width="700"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ravenwhisp/Engine_Master_UPC/main/wiki-assets/AelorinOriginal.PNG" width="400"/>
 </p>
 
 ### 🎮 Abilities
