@@ -9,10 +9,10 @@
 ### 3️⃣ [Core Pillars](Core-Pillars)
 ### 4️⃣ [Moodboard](Moodboard)
 ### 5️⃣ [Story](Story)
-### 7️⃣ [Characters](Characters)
-### 8️⃣ [Visual Goals](Visual-Goals)
-### 9️⃣ [Tech & Tools](Tech-&-Tools)
-### 🔟 [Competitors](Competitors)
+### 6️⃣ [Characters](Characters)
+### 7️⃣ [Visual Goals](Visual-Goals)
+### 8️⃣ [Tech & Tools](Tech-&-Tools)
+### 9️⃣ [Competitors](Competitors)
 ---
 
 ## 📘 Game Design Document (GDD)
