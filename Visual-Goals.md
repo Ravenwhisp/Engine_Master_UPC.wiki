@@ -25,6 +25,13 @@ Color supports both mood and gameplay, so it's important to maintain the color s
 - Lighting is used to highlight important elements and guide attention, not to achieve realism.
 - Typography sets the mood of the game, it's important that its readable for the players and also transmits the same energy as the game. For this reason we have chosen _Grenze_ for the overall typeface and _Canterbury_ for the title typeface
 
+The color scheme that we are searching for are warm and neutral colors for the overall game. However, the main characters, main enemies, the bound that pushes Lýriel and Death together and other puntual things have their own color scheme to make it visually easier to identify. As example, the main enemy will have implemented red colors to symbolize danger.
+
+**UI color Scheme:**
+<p align="center">
+  <img src="https://github.com/Ravenwhisp/Engine_Master_UPC/blob/main/wiki-assets/UI_TemporaryColorScheme.PNG" width="325"/>
+</p>
+
 ---
 
 ## 🏃 Animation
