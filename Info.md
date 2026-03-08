@@ -10,7 +10,7 @@
 |---|---|
 | **Title** | Bound By Death |
 | **Studio** | Ravenwhisp Studios |
-| **Website** | [ravenwhispstudios.github.io](https://ravenwhispstudios.github.io/) |
+| **Website** | [ravenwhispstudios.github.io](https://github.com/Ravenwhisp) |
 
 ---
 
