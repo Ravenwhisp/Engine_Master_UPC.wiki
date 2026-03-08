@@ -60,13 +60,14 @@ For the gameplay interface we're aiming to have both players, each one in a side
 
 We want to maintain the same visual appearance through the menus.   
 <p align="center"><img src="https://github.com/Ravenwhisp/Engine_Master_UPC/blob/main/wiki-assets/UI_MainMenu.png" width="750"/></p>
-<p align="center"> MAIN MENU </p>
+<p align="center">MAIN MENU</p>
+
 <p align="center"><img src="https://github.com/Ravenwhisp/Engine_Master_UPC/blob/main/wiki-assets/UI_ControlsMenu.png" width="750"/></p>
-<p align="center"> CONTROLS MENU </p>
+<p align="center">CONTROLS MENU</p>
 <p align="center"><img src="https://github.com/Ravenwhisp/Engine_Master_UPC/blob/main/wiki-assets/UI_CreditMenu.png" width="750"/></p>
-<p align="center"> CREDIT MENU </p>
+<p align="center">CREDIT MENU</p>
 <p align="center"><img src="https://github.com/Ravenwhisp/Engine_Master_UPC/blob/main/wiki-assets/UI_DieMenu.png" width="750"/></p>
-<p align="center"> DEATH MENU </p>
+<p align="center">DEATH MENU</p>
 
 ---
 
